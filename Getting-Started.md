@@ -127,7 +127,7 @@ To start that script, we need to define its `class_name` and its **superclass**.
 Since this is the first version of this `LokStorageAccessor`, I recommend
 setting its name to something like `PlayerAccessorV1`.
 
-```
+```gdscript
 class_name PlayerAccessorV1
 extends LokStorageAccessorVersion
 ```
@@ -209,7 +209,7 @@ The `"data"` key is what we're interested in right now,
 since that's where a `Dictionary` with the **loaded data** itself is
 **located**.
 
-```
+```gdscript
 func _consume_data(res: Dictionary, deps: Dictionary) -> void:
 	var player := deps.get(&"player") as Player
 	var sprite := deps.get(&"sprite") as Sprite2D
